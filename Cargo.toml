@@ -1,0 +1,17 @@
+[package]
+name = "gmatch-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["iktorova1935"]
+license = "MIT"
+description = "Match paths against glob patterns with brace expansion"
+
+[dependencies]
+
+[lib]
+name = "gmatch"
+path = "src/lib.rs"
+
+[[bin]]
+name = "gmatch"
+path = "src/main.rs"
